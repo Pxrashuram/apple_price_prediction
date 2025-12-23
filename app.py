@@ -38,7 +38,7 @@ st.markdown("---")
 
 @st.cache_data
 def load_data():
-    df = pd.read_csv("AAPL_cleaned.csv")
+    df = pd.read_csv("data/AAPL_cleaned.csv")
     df["Date"] = pd.to_datetime(df["Date"])
     df.set_index("Date", inplace=True)
     return df
